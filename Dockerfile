@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS source
+FROM alpine:3.25 AS source
 RUN mkdir /config
 
 FROM gcr.io/distroless/static:nonroot
